@@ -1,0 +1,6 @@
+url: https://github.com/csong8904-spec/dsh-ai-relay-cards
+name: csong8904-spec/dsh-ai-relay-cards
+category: memory
+description:
+  en: 'User-confirmed relay cards keep preferences and project context across DeepSeek Harness chats.'
+  zh: 'AI 接力卡：用你确认过的卡片，把偏好和项目背景带到下一次对话。'
